@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O nome que chegou tarde — manual para diagnosticados na vida adulta</title>
+<meta name="description" content="Psicoeducação com fontes para quem descobriu ser neurodivergente já adulto: por que demorou, o que é disfunção executiva, burnout autista, múltiplos diagnósticos e dores invisíveis.">
+<meta property="og:title" content="O nome que chegou tarde">
+<meta property="og:description" content="Manual de psicoeducação para pessoas diagnosticadas na vida adulta. Com fontes, sem promessa de cura, sem culpa.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{
+  --bg:#faf8f5; --bg-elev:#ffffff; --fg:#16130f; --fg-dim:#544c43;
+  --line:#e0d9ce; --accent:#2f5d50; --accent-soft:#e6efe9;
+  --warn:#8a5a12; --warn-soft:#f6eddc;
+  --radius:10px; --measure:68ch;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#12100e; --bg-elev:#1b1815; --fg:#f0ebe4; --fg-dim:#b3a89c;
+    --line:#2e2924; --accent:#6fc0a5; --accent-soft:#18271f;
+    --warn:#d9ac5c; --warn-soft:#2a2114;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#12100e; --bg-elev:#1b1815; --fg:#f0ebe4; --fg-dim:#b3a89c;
+  --line:#2e2924; --accent:#6fc0a5; --accent-soft:#18271f;
+  --warn:#d9ac5c; --warn-soft:#2a2114;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--bg);color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:1.06rem;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:var(--measure);margin:0 auto;padding:0 22px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:var(--bg);padding:12px 20px;font-weight:700;z-index:50}
+.skip:focus{left:0}
+
+header{padding:64px 0 40px;border-bottom:1px solid var(--line)}
+.kicker{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-dim);margin:0 0 14px}
+h1{font-size:clamp(1.9rem,5.5vw,2.7rem);line-height:1.18;margin:0 0 16px;letter-spacing:-.02em}
+.sub{font-size:1.12rem;color:var(--fg-dim);margin:0}
+
+h2{font-size:1.42rem;margin:52px 0 14px;line-height:1.3;letter-spacing:-.01em;scroll-margin-top:20px}
+h3{font-size:1.1rem;margin:30px 0 8px;line-height:1.35}
+p,li{max-width:var(--measure)}
+ul,ol{padding-left:22px}
+li{margin-bottom:9px}
+strong{font-weight:700}
+
+.box{border-radius:var(--radius);padding:20px 22px;margin:26px 0;border:1px solid var(--line);background:var(--bg-elev)}
+.box.accent{border-left:4px solid var(--accent);background:var(--accent-soft)}
+.box.warn{border-left:4px solid var(--warn);background:var(--warn-soft)}
+.box p:first-child{margin-top:0}
+.box p:last-child{margin-bottom:0}
+.box h3{margin-top:0}
+
+nav.toc{background:var(--bg-elev);border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:34px 0}
+nav.toc h2{margin:0 0 10px;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fg-dim)}
+nav.toc ol{margin:0;padding-left:20px}
+nav.toc li{margin-bottom:6px}
+
+.dupla{border-left:3px solid var(--accent);padding:4px 0 4px 18px;margin:22px 0;font-style:italic;color:var(--fg-dim)}
+
+table{width:100%;border-collapse:collapse;margin:22px 0;font-size:.95rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;color:var(--fg-dim)}
+.scroll-x{overflow-x:auto}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.fontes{font-size:.92rem}
+.fontes li{margin-bottom:12px}
+
+footer{margin-top:60px;padding:34px 0 60px;border-top:1px solid var(--line);color:var(--fg-dim);font-size:.92rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header>
+  <div class="wrap">
+    <p class="kicker">Manual de psicoeducação</p>
+    <h1>O nome que chegou tarde</h1>
+    <p class="sub">
+      Para quem descobriu, já adulto, que havia uma explicação — e passou a vida sendo cobrado por
+      algo que nunca foi falta de esforço.
+    </p>
+  </div>
+</header>
+
+<main class="wrap" id="conteudo">
+
+  <div class="box warn">
+    <h3>Antes de tudo: o que este material é e o que não é</h3>
+    <p>
+      Isto é <strong>psicoeducação</strong>: informação organizada, com as fontes à vista, para ajudar
+      alguém a entender o próprio funcionamento e conversar melhor com quem cuida dele.
+    </p>
+    <p>
+      <strong>Não é diagnóstico, não é tratamento e não substitui profissional de saúde.</strong>
+      Nenhum texto na internet — este inclusive — pode dizer quem você é. Reconhecer-se numa descrição
+      é um bom motivo para procurar avaliação, nunca para concluí-la sozinho.
+    </p>
+  </div>
+
+  <nav class="toc" aria-label="Índice">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#tarde">O que muda quando o nome chega tarde</a></li>
+      <li><a href="#demorou">Por que demorou tanto</a></li>
+      <li><a href="#preguica">Disfunção executiva não é preguiça</a></li>
+      <li><a href="#burnout">Burnout autista não é depressão</a></li>
+      <li><a href="#multiplos">Quando são vários ao mesmo tempo</a></li>
+      <li><a href="#invisivel">Dores invisíveis</a></li>
+      <li><a href="#brasil">Por onde começar no Brasil</a></li>
+      <li><a href="#fontes">Fontes</a></li>
+    </ol>
+  </nav>
+
+  <h2 id="tarde">1. O que muda quando o nome chega tarde</h2>
+
+  <p>
+    Quem recebe a identificação na vida adulta costuma descrever duas coisas ao mesmo tempo, e não
+    em sequência: <strong>alívio e luto</strong>. A pesquisa qualitativa registrou tanto isso que
+    apareceu na literatura a palavra-valise <em>grelief</em> — <em>grief</em> mais <em>relief</em>.
+  </p>
+
+  <p>
+    O alívio vem de finalmente ter um mapa. O luto quase nunca é da neurodivergência em si: é pelos
+    anos sem contexto, pelo apoio que não existiu, pelas explicações erradas que a pessoa aceitou
+    sobre si mesma. Uma revisão sistemática de 2026 sobre reconstrução de identidade em adultos
+    identificados com autismo e/ou TDAH resumiu no título uma frase recorrente dos participantes:
+    <em>"você se torna você mesmo, seu eu completo, o eu verdadeiro"</em>.
+  </p>
+
+  <p>
+    Um estudo com mulheres diagnosticadas depois dos 30 descreveu esse estado como
+    <strong>liminar e sustentado</strong>: alívio e luto não são etapas que se superam uma após a
+    outra, são processos que convivem. Se você sente os dois de uma vez e acha que isso é
+    contradição sua, não é. É o padrão descrito.
+  </p>
+
+  <div class="box accent">
+    <p>
+      Um efeito comum e pouco falado: a pessoa começa a <strong>reler a própria biografia</strong>.
+      Episódios antigos — a demissão, o término, o ano em que "desandou", a matéria que travou —
+      passam a ter outra explicação. Isso é trabalhoso e costuma doer antes de aliviar.
+    </p>
+  </div>
+
+  <h2 id="demorou">2. Por que demorou tanto</h2>
+
+  <p>Não foi por falta de sinal. Foi por uma combinação de razões documentadas.</p>
+
+  <h3>O critério foi construído sobre outro perfil</h3>
+  <p>
+    Os quadros diagnósticos se formaram a partir de apresentações majoritariamente masculinas e
+    infantis. Adultas sem prejuízo intelectual ou de linguagem são sistematicamente sub-reconhecidas,
+    porque as manifestações são mais sutis e porque elas usam mais estratégias compensatórias.
+  </p>
+
+  <h3>Camuflagem (<em>masking</em>)</h3>
+  <p>
+    Camuflar é performar neurotipicidade: ensaiar conversa, imitar expressão, esconder estímulo,
+    segurar reação. Funciona — e é justamente por funcionar que atrasa o reconhecimento: quem é bom
+    em parecer bem raramente é visto por dentro.
+  </p>
+  <p>
+    O custo é medido. Camuflagem alta aparece associada de forma consistente a ansiedade, depressão,
+    confusão de identidade e risco aumentado de suicidalidade, com efeito mais forte em mulheres e em
+    pessoas identificadas tardiamente. Uma revisão sistemática sobre as consequências da camuflagem
+    social em adultos autistas reúne esse conjunto de achados.
+  </p>
+
+  <p class="dupla">
+    Há um nome antigo para essa experiência, vindo de outro campo. Du Bois chamou de dupla
+    consciência: enxergar-se pelos olhos de um mundo que mede você por uma régua que não é sua.
+    Camuflar é isso, no corpo — e ajuda a entender por que o cansaço não passa com férias.
+  </p>
+
+  <h3>Diagnósticos anteriores que ocuparam o lugar</h3>
+  <p>
+    Chama-se <strong>sobreposição diagnóstica</strong> (<em>diagnostic overshadowing</em>): traços
+    autistas são lidos como sintoma de um quadro mais familiar ao clínico. Antes da identificação
+    correta, é comum a pessoa ter recebido rótulos de ansiedade, depressão, transtorno alimentar,
+    transtorno bipolar ou transtorno de personalidade <em>borderline</em>.
+  </p>
+  <p>
+    Um estudo fenomenológico com adultos autistas que antes haviam recebido diagnóstico de
+    personalidade <em>borderline</em> registrou que, na maioria dos casos, os próprios participantes
+    entendiam aquele diagnóstico como equivocado — e descreviam o atraso que ele causou.
+  </p>
+
+  <div class="box warn">
+    <p>
+      <strong>Cuidado com a conclusão fácil.</strong> "Foi tudo diagnóstico errado" nem sempre é
+      verdade: as condições podem coexistir de fato, e abandonar tratamento por conta própria é
+      perigoso. O ponto aqui não é invalidar diagnósticos anteriores — é saber que a revisão é
+      legítima e pode ser pedida.
+    </p>
+  </div>
+
+  <h3>E, no Brasil, o acesso</h3>
+  <p>
+    Avaliação de adulto é cara, demorada e concentrada em poucos centros. Quem tem dinheiro faz em
+    semanas; quem depende do SUS entra numa fila e, ao sair dela, frequentemente entra em outra, a do
+    tratamento. Diagnóstico tardio, aqui, também é uma questão de classe — e vale dizer com todas as
+    letras: parte do que se chama de "descoberta tardia" é, na prática, <strong>acesso negado por
+    tempo demais</strong>.
+  </p>
+
+  <h2 id="preguica">3. Disfunção executiva não é preguiça</h2>
+
+  <p>
+    Função executiva é o conjunto de processos que permite iniciar uma tarefa, sustentar atenção,
+    planejar, alternar entre atividades, organizar e regular emoção. Quando esses processos funcionam
+    de modo atípico, o resultado aparece de fora como atraso, desorganização, "falta de força de
+    vontade".
+  </p>
+
+  <p>
+    A literatura é direta quanto a isso: dificuldades de planejamento, gestão de tempo, regulação
+    emocional e flexibilidade cognitiva refletem <strong>diferenças neurobiológicas, não déficit de
+    motivação</strong>.
+  </p>
+
+  <h3>O ciclo que ninguém vê</h3>
+  <p>
+    Há um circuito descrito que explica por que isso piora com o tempo:
+  </p>
+  <ol>
+    <li>a pessoa falha repetidamente em tarefas que todos tratam como triviais;</li>
+    <li>o fracasso repetido no banal corrói a autoestima;</li>
+    <li>surgem ansiedade e depressão;</li>
+    <li><strong>ansiedade e depressão prejudicam ainda mais a função executiva</strong>;</li>
+    <li>volta ao passo 1, agora mais difícil.</li>
+  </ol>
+
+  <div class="box accent">
+    <p>
+      É por isso que a moldura de "autossabotagem" — tão comum em conteúdo de autoajuda — pode
+      machucar. Dizer a alguém nessa espiral que falta disciplina não é informação nova: é a
+      repetição da frase que essa pessoa ouve desde criança, agora com aparência de diagnóstico.
+    </p>
+  </div>
+
+  <h2 id="burnout">4. Burnout autista não é depressão</h2>
+
+  <p>
+    Em 2020, Dora Raymaker e colegas publicaram a primeira definição rigorosa de <em>autistic
+    burnout</em>, construída com pesquisa participativa: entrevistas com adultos autistas somadas à
+    análise de relatos públicos escritos pelas próprias pessoas.
+  </p>
+
+  <p>A definição descreve uma síndrome que resulta de:</p>
+  <ul>
+    <li><strong>estresse crônico de vida</strong>, somado a</li>
+    <li><strong>descompasso entre expectativas e capacidades</strong>, sem</li>
+    <li><strong>apoio adequado</strong>.</li>
+  </ul>
+
+  <p>E se caracteriza por:</p>
+  <ul>
+    <li>exaustão difusa e prolongada — tipicamente <strong>três meses ou mais</strong>;</li>
+    <li><strong>perda de habilidades</strong> que a pessoa já tinha (falar, cozinhar, dirigir, sair);</li>
+    <li><strong>tolerância reduzida a estímulo</strong> — luz, som, textura, gente.</li>
+  </ul>
+
+  <div class="scroll-x">
+  <table>
+    <caption class="sr-only">Diferenças descritas entre burnout autista e depressão</caption>
+    <thead>
+      <tr><th>&nbsp;</th><th>Burnout autista</th><th>Depressão</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Interesse nas coisas</td>
+        <td>Costuma seguir existindo — falta é energia e capacidade de executar</td>
+        <td>Perda de interesse profunda é característica</td>
+      </tr>
+      <tr>
+        <td>Sono</td>
+        <td>Alterações menos centrais no quadro</td>
+        <td>Alterações significativas são característica marcante</td>
+      </tr>
+      <tr>
+        <td>Estímulo sensorial</td>
+        <td>Tolerância cai de forma marcada</td>
+        <td>Não é traço definidor</td>
+      </tr>
+      <tr>
+        <td>O que alivia</td>
+        <td>Redução de demanda e de estímulo, apoio, tempo</td>
+        <td>Tratamento próprio do quadro depressivo</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="box warn">
+    <p>
+      Os dois <strong>podem coexistir</strong>, e distinguir não é tarefa de autodiagnóstico — é
+      conversa com profissional. A utilidade prática de conhecer a diferença é outra: quando o que
+      está acontecendo é burnout autista, "se animar", "fazer exercício" e "sair de casa" podem
+      aumentar a carga em vez de aliviar. Descanso, aqui, significa <strong>retirar demanda</strong>.
+    </p>
+  </div>
+
+  <h2 id="multiplos">5. Quando são vários ao mesmo tempo</h2>
+
+  <p>
+    Múltiplos diagnósticos não são exceção. Estimativas de estudos apontam que
+    <strong>entre 50% e 70% das pessoas autistas também preenchem critérios para TDAH</strong> — a
+    combinação chamada informalmente de <strong>AuDHD</strong>. É a coocorrência mais relatada em
+    adultos autistas.
+  </p>
+
+  <h3>Necessidades em conflito</h3>
+  <p>
+    O que torna a combinação particularmente difícil não é a soma, é a <strong>contradição
+    interna</strong>. Traços que em cada condição isolada seriam coerentes passam a se opor:
+  </p>
+  <ul>
+    <li>necessidade de rotina e previsibilidade × busca constante de novidade e estímulo;</li>
+    <li>sobrecarga fácil × incapacidade de desacelerar e recarregar;</li>
+    <li>na transição entre tarefas, o TDAH já procura o próximo assunto interessante enquanto o
+        autismo sente a quebra de previsibilidade como ameaça — a troca é atacada dos dois lados.</li>
+  </ul>
+
+  <p>
+    Há também <strong>efeito aditivo sobre a função executiva</strong>: as dificuldades tendem a ser
+    mais acentuadas na combinação do que em qualquer uma das condições sozinha, e estudos apontam
+    mais dificuldades no funcionamento cotidiano em AuDHD do que em autismo ou TDAH isolados.
+  </p>
+
+  <div class="box accent">
+    <p>
+      Consequência prática: <strong>estratégia pensada para uma condição pode piorar a outra.</strong>
+      Rotina rígida demais adoece pelo tédio; estímulo demais adoece pela sobrecarga. Quem vive isso
+      não está sendo inconsistente — está gerenciando dois sistemas que pedem coisas opostas.
+    </p>
+  </div>
+
+  <h2 id="invisivel">6. Dores invisíveis</h2>
+
+  <p>
+    "Invisível" aqui tem dois sentidos, e os dois pesam.
+  </p>
+
+  <h3>O que os outros não veem</h3>
+  <p>
+    Necessidade de apoio que não aparece no corpo tende a ser tratada como inexistente — ou como
+    exagero, manipulação, frescura. Quem camufla bem sofre o dobro: quanto melhor a performance,
+    menos crédito recebe quando pede ajuda.
+  </p>
+
+  <h3>O que a própria pessoa não consegue ler</h3>
+  <p>
+    <strong>Interocepção</strong> é a percepção dos sinais internos do corpo — fome, sede, dor,
+    vontade de urinar, aceleração do coração, o começo de uma crise. <strong>Alexitimia</strong> é a
+    dificuldade de identificar e nomear as próprias emoções. As duas são frequentes em pessoas
+    neurodivergentes, e ambas aparecem na literatura como fatores que podem contribuir para o
+    desenvolvimento e a manutenção de dor crônica, além de dificultar seu manejo.
+  </p>
+  <p>
+    Isso explica um relato comum: perceber que estava faminto, exausto ou em sofrimento
+    <em>só depois</em> de entrar em colapso. Não é desatenção consigo — é um sinal que chega
+    ambíguo.
+  </p>
+
+  <h3>A hipermobilidade articular</h3>
+  <p>
+    Há uma linha de pesquisa ligando hipermobilidade articular a neurodivergência, disautonomia e
+    dor. Estudos do grupo de Jessica Eccles encontraram diferenças estruturais cerebrais associadas
+    à hipermobilidade e maior sensibilidade interoceptiva no grupo hipermóvel.
+  </p>
+
+  <div class="box warn">
+    <p>
+      <strong>Ressalva necessária:</strong> esta é uma área <strong>ativa e ainda em construção</strong>,
+      com amostras pequenas e mecanismos em investigação. Não é caso de concluir que dor crônica
+      "vem da" neurodivergência, nem o contrário. Dor persistente pede investigação clínica própria,
+      sempre.
+    </p>
+  </div>
+
+  <h2 id="brasil">7. Por onde começar no Brasil</h2>
+
+  <p>Sem promessa de que é rápido — mas os caminhos existem e são direito.</p>
+
+  <h3>Pela rede pública</h3>
+  <ul>
+    <li><strong>UBS (posto de saúde)</strong> — porta de entrada; peça encaminhamento para saúde
+        mental e registre a queixa por escrito no prontuário.</li>
+    <li><strong>CAPS</strong> — Centro de Atenção Psicossocial, com equipe multiprofissional
+        (psiquiatria, psicologia, serviço social, enfermagem), que faz acolhimento e monta plano de
+        cuidado. Para adultos, o CAPS II costuma ser a referência.</li>
+    <li><strong>CER</strong> — Centro Especializado em Reabilitação, uma das portas de entrada para
+        atendimento de pessoas autistas no SUS.</li>
+    <li><strong>Ambulatórios de universidade</strong> — costumam ser onde há avaliação de adulto, com
+        fila, mas com equipe experiente.</li>
+  </ul>
+
+  <h3>O que a lei garante</h3>
+  <ul>
+    <li><strong>Lei 12.764/2012 (Lei Berenice Piana)</strong> — a pessoa com transtorno do espectro
+        autista é considerada pessoa com deficiência <strong>para todos os efeitos legais</strong>.</li>
+    <li><strong>Lei 10.216/2001</strong> — assegura o direito ao atendimento em saúde mental.</li>
+  </ul>
+
+  <div class="box accent">
+    <p>
+      <strong>Vale saber:</strong> apoio não depende de laudo para começar. Ajustes de rotina,
+      redução de estímulo, adaptação de ambiente e de carga não exigem autorização de ninguém. O
+      laudo é necessário para <em>direitos formais</em> — não para você começar a tratar seu
+      funcionamento com menos crueldade.
+    </p>
+  </div>
+
+  <div class="box warn">
+    <p>
+      <strong>Se você estiver em sofrimento agudo ou pensando em morrer:</strong> o
+      <strong>CVV atende pelo telefone 188</strong>, 24 horas, gratuito, em todo o Brasil — também por
+      chat em <a href="https://www.cvv.org.br" target="_blank" rel="noopener">cvv.org.br</a>. Em
+      emergência, procure a UPA ou o pronto-socorro mais próximo, ou ligue 192 (SAMU).
+    </p>
+  </div>
+
+  <h2 id="fontes">8. Fontes</h2>
+
+  <p class="fontes">
+    Material de divulgação — a leitura dos estudos originais é sempre preferível ao resumo. Onde a
+    evidência é contestada ou preliminar, isso está dito no corpo do texto.
+  </p>
+
+  <ul class="fontes">
+    <li>Raymaker, D. M. et al. (2020). "Having All of Your Internal Resources Exhausted Beyond Measure
+      and Being Left with No Clean-Up Crew": Defining Autistic Burnout. <em>Autism in Adulthood</em>.
+      <a href="https://pubmed.ncbi.nlm.nih.gov/32851204/" target="_blank" rel="noopener">PubMed</a></li>
+    <li>Meldrum, P., Johnson, B. P., Lo, B. C. Y., Bedelis, M. L., &amp; Rabba, A. S. (2026).
+      "You Become Yourself, Your Full Self, the True Self": A Systematic Review of Neurodivergent
+      Adults' Experiences of Identity Reconstruction Following Diagnosis of Autism and/or ADHD in
+      Adulthood. <em>Autism in Adulthood</em>.
+      <a href="https://doi.org/10.1177/25739581261427260" target="_blank" rel="noopener">doi:10.1177/25739581261427260</a></li>
+    <li>Grief, Relief, and Belief: A Social Media Study on Late Identification of Neurodivergence.
+      <a href="https://pubmed.ncbi.nlm.nih.gov/41933478/" target="_blank" rel="noopener">PubMed</a></li>
+    <li>Tamilson, B., Eccles, J. A., &amp; Shaw, S. C. K. (2025). The experiences of autistic adults
+      who were previously diagnosed with borderline or emotionally unstable personality disorder: A
+      phenomenological study. <em>Autism</em>.
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11816473/" target="_blank" rel="noopener">PMC</a></li>
+    <li>The consequences of social camouflaging in autistic adults: A systematic review.
+      <a href="https://www.sciencedirect.com/science/article/pii/S3050656525000288" target="_blank" rel="noopener">ScienceDirect</a></li>
+    <li>Diagnostic challenges of autism spectrum disorder in women without intellectual or language
+      impairments: a narrative review.
+      <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12467426/" target="_blank" rel="noopener">PMC</a></li>
+    <li>Eccles, J. A. et al. (2021). Joint Hypermobility Links Neurodivergence to Dysautonomia and
+      Pain. <em>Frontiers in Psychiatry</em>.
+      <a href="https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2021.786916/full" target="_blank" rel="noopener">Frontiers</a></li>
+    <li>The Association Between Alexithymia, Interoception, and Pain: A Systematic Review.
+      <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12551025/" target="_blank" rel="noopener">PMC</a></li>
+    <li>Executive Function: Cognition and Behaviour in Adults with Autism Spectrum Disorders.
+      <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6751156/" target="_blank" rel="noopener">PMC</a></li>
+    <li>American Psychiatric Association — When Autism and ADHD Occur Together.
+      <a href="https://www.psychiatry.org/news-room/apa-blogs/when-autism-and-adhd-occur-together" target="_blank" rel="noopener">psychiatry.org</a></li>
+    <li>Brasil. <strong>Lei nº 12.764/2012</strong> (Lei Berenice Piana) e
+      <strong>Lei nº 10.216/2001</strong>.</li>
+  </ul>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>
+      Escrito em agosto de 2026. Faz parte de um acervo sobre raça, classe, gênero e alienação —
+      <a href="https://lucasdoreac.github.io/">lucasdoreac.github.io</a>.
+    </p>
+    <p>
+      Correções são bem-vindas, e afirmação sem fonte não deveria sobreviver aqui: abra uma
+      <a href="https://github.com/Lucasdoreac/neurodivergencia-diagnostico-tardio/issues" target="_blank" rel="noopener">issue</a>.
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
